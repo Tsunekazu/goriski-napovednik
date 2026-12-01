@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "time": "20:00",
-  "title": "Žile",
-  "venue": "Kulturni dom Gorica",
-  "city": "GO",
-  "cat": "gledalisce",
-  "src": "robin.si",
-  "sub": "SEZONA SSG 2026/27",
-  "url": "https://www.robin.si/dogodek/gorica-kulturni-dom-sezona-ssg-2026-27-predstava-zile/"
- },
- {
   "date": "2026-12-02",
   "time": "18:00",
   "title": "Kosovel v kamišibaju",
@@ -30,6 +19,38 @@
   "src": "robin.si",
   "sub": "Kamišibaj pripovedovanje",
   "url": "https://www.robin.si/dogodek/miren-krajevna-knjiznica-kamisibaj-pripovedovanje-zgodbe-iz-zivljenja-aleksandrink-v-prozi-in-poeziji/",
+  "ring": true
+ },
+ {
+  "date": "2026-12-03",
+  "time": "20:00",
+  "title": "V potu mojega obraza",
+  "venue": "SNG Nova Gorica",
+  "city": "NG",
+  "cat": "gledalisce",
+  "src": "robin.si",
+  "sub": "Ta veseli dan kulture",
+  "url": "https://www.robin.si/dogodek/nova-gorica-sng-ta-veseli-dan-kulture-predstava-v-potu-mojega-obraza/"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "18:00",
+  "title": "Komigo Baby 2026/27 - Mama, OČKA...gremo v gledališče! Tretja predstava »Praznični Zim-bim-bim« in obisk Miklavža",
+  "venue": "Kulturni dom Gorica",
+  "city": "GO",
+  "cat": "gledalisce",
+  "src": "robin.si",
+  "url": "https://www.robin.si/dogodek/gorica-kulturni-dom-komigo-baby-2026-27-mama-ocka-gremo-v-gledalisce-tretja-predstava-praznicni-zim-bim-bim-in-obisk-miklavza/"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "17:00",
+  "title": "Zimski gledališki abonma - Kako se ne poročiti",
+  "venue": "dvorana",
+  "city": "NG",
+  "cat": "gledalisce",
+  "src": "robin.si",
+  "url": "https://www.robin.si/dogodek/kanal-dvorana-zimski-gledaliski-abonma-kako-se-ne-porociti/",
   "ring": true
  }
 ]

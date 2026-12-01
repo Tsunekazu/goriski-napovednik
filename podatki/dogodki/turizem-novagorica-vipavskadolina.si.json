@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "time": "20:00",
-  "title": "Prva predstava rednega abonmaja SSG - Žile",
-  "venue": "KC Lojze Bratuž",
-  "city": "GO",
-  "cat": "gledalisce",
-  "src": "turizem-novagorica-vipavskadolina.si",
-  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-11-30/2026112510580899/prva-predstava-rednega-abonmaja-ssg--zile/"
- },
- {
   "date": "2026-12-02",
   "time": "18:00",
   "title": "Kosovel v kamišibaju",
@@ -28,5 +18,15 @@
   "cat": "gledalisce",
   "src": "turizem-novagorica-vipavskadolina.si",
   "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-13/2026112511290218/za-pocit-veselo-na-kubik-abonma-komedij:-primorske-zdrahe/"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "18:00",
+  "title": "Muzejski torkov večer: jubilejna 50. številka zbornika Goriški letnik",
+  "venue": "Grad Kromberk",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-15/2026113015132934/muzejski-torkov-vecer:-jubilejna-50-stevilka-zbornika-goriski-letnik/"
  }
 ]
