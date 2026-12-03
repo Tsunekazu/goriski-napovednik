@@ -1,13 +1,33 @@
 [
  {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "time": "18:00",
-  "title": "Kosovel v kamišibaju",
-  "venue": "Knjigarna kavarna Maks",
-  "city": "NG",
+  "title": "Miklavževanje in predstava Praznični Zim-Bim-Bim",
+  "venue": "Kulturni dom Gorica",
+  "city": "GO",
   "cat": "gledalisce",
   "src": "turizem-novagorica-vipavskadolina.si",
-  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-02/2026112711530566/kosovel-v-kamisibaju/"
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-04/2026113009064703/miklavzevanje-in-predstava-praznicni-zimbimbim/"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "19:00",
+  "title": "Miklavžev koncert",
+  "venue": "Coroninijev dvorec Šempeter pri Gorici",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-04/2026120213592275/miklavzev-koncert/"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "18:00",
+  "title": "Koncert vokalnega kvarteta Elinor: Enkrat še, srce",
+  "venue": "Velika dvorana občinske palače v Novi Gorici",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-12/2026120215084978/koncert-vokalnega-kvarteta-elinor:-enkrat-se,-srce/"
  },
  {
   "date": "2026-12-13",

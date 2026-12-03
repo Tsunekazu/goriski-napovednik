@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "time": "21:00",
-  "title": "Marcinelle. Storia di minatori",
-  "venue": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)",
-  "city": "GO",
-  "cat": "gledalisce",
-  "src": "artistiassociatigorizia.it",
-  "sub": "Teatro di Gradisca",
-  "url": "https://www.artistiassociatigorizia.it/events/marcinelle-gradisca-teatro-26-27/",
-  "ring": true
- },
- {
   "date": "2026-12-08",
   "time": "21:00",
   "title": "Il lago dei cigni",
@@ -74,7 +62,7 @@
  {
   "date": "2026-12-21",
   "time": "21:00",
-  "title": "Gospel sounds and christmas songs",
+  "title": "Christmas gospel concert",
   "venue": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)",
   "city": "GO",
   "cat": "gledalisce",
@@ -213,6 +201,18 @@
   "src": "artistiassociatigorizia.it",
   "sub": "Teatro di Gradisca",
   "url": "https://www.artistiassociatigorizia.it/events/la-lettera-gradisca-teatro-26-27/",
+  "ring": true
+ },
+ {
+  "date": "2027-03-04",
+  "time": "21:00",
+  "title": "Argo",
+  "venue": "Teatro Comunale di Cormòns",
+  "city": "GO",
+  "cat": "gledalisce",
+  "src": "artistiassociatigorizia.it",
+  "sub": "Teatro di Cormons",
+  "url": "https://www.artistiassociatigorizia.it/events/argo-cormons-teatro-26-27/",
   "ring": true
  }
 ]

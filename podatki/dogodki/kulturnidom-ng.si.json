@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "time": "20:15",
-  "title": "Keltska utopija (2025)",
-  "venue": "Kulturni dom Nova Gorica",
-  "city": "NG",
-  "cat": "film",
-  "src": "kulturnidom-ng.si",
-  "sub": "Mala dvorana",
-  "url": "https://kulturnidom-ng.si/events/keltska-utopija-2025/",
-  "price": "4,50–5,50 €"
- },
- {
   "date": "2026-12-03",
   "time": "19:00",
   "title": "TV Poper v živo",
@@ -226,6 +214,28 @@
   "sub": "Mala dvorana",
   "url": "https://kulturnidom-ng.si/events/njihova-tamlada-2026/",
   "price": "4,50–5,50 €"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "17:30",
+  "title": "Kratki za otroke",
+  "venue": "Kulturni dom Nova Gorica",
+  "city": "NG",
+  "cat": "film",
+  "src": "kulturnidom-ng.si",
+  "sub": "Noč kratkih filmov · Mala dvorana",
+  "url": "https://kulturnidom-ng.si/events/kratki-za-otroke/"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "19:00",
+  "title": "Kratki za odrasle – ljubljenci evropskih občinstev (Esfaa)",
+  "venue": "Kulturni dom Nova Gorica",
+  "city": "NG",
+  "cat": "film",
+  "src": "kulturnidom-ng.si",
+  "sub": "Noč kratkih filmov · Mala dvorana",
+  "url": "https://kulturnidom-ng.si/events/kratki-za-odrasle-ljubljenci-evropskih-obcinstev-esfaa/"
  },
  {
   "date": "2026-12-22",
