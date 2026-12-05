@@ -1,48 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "18:00",
-  "title": "Komigo Baby 2026/27 - Mama, OČKA...gremo v gledališče! Tretja predstava »Praznični Zim-bim-bim« in obisk Miklavža",
-  "venue": "Kulturni dom Gorica",
-  "city": "GO",
-  "cat": "gledalisce",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/gorica-kulturni-dom-komigo-baby-2026-27-mama-ocka-gremo-v-gledalisce-tretja-predstava-praznicni-zim-bim-bim-in-obisk-miklavza/"
- },
- {
-  "date": "2026-12-04",
-  "time": "18:00",
-  "title": "Skrivnosti iz nabiralnikov",
-  "venue": "Dvorana Zadružnega doma na Vogrskem",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "robin.si",
-  "sub": "Decembrski koncert",
-  "url": "https://www.robin.si/dogodek/vogrsko-dvorana-zadruznega-doma-na-vogrskem-decembrski-koncert-skrivnosti-iz-nabiralnikov/",
-  "ring": true
- },
- {
-  "date": "2026-12-04",
-  "time": "19:00",
-  "title": "Kjer pesem se rodi",
-  "venue": "dvorana Antona Mlečnika",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/bukovica-dvorana-antona-mlecnika-koncert-kjer-pesem-se-rodi/",
-  "ring": true
- },
- {
-  "date": "2026-12-04",
-  "time": "19:00",
-  "title": "Miklavžev koncert",
-  "venue": "Coroninijev dvorec",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/sempeter-pri-gorici-coroninijev-dvorec-miklavzev-koncert/"
- },
- {
   "date": "2026-12-06",
   "time": "17:00",
   "title": "Zimski gledališki abonma - Kako se ne poročiti",
