@@ -2,7 +2,7 @@
 
 When Jure opens this repo and says **"refresh"**, **"update"**, **"osveži"**, or pastes events/flyers/links from Facebook or Instagram, follow this exact checklist.
 
-GitHub Actions (`.github/workflows/posodobi.yml`) already updates the 14 coded scrapers every night for $0 and deploys to `https://tsunekazu.github.io/goriski-napovednik/`. Your periodic manual run handles:
+GitHub Actions (`.github/workflows/posodobi.yml`) already updates the 14 coded scrapers every night for $0 and deploys to `https://goradar.eu/`. Your periodic manual run handles:
 1. Checking & repairing any broken coded scraper.
 2. Refreshing active `"fetch": "ai"` pages that actually changed — using **your own reading** ($0 API cost).
 3. Adding any Facebook/Instagram/manual gigs Jure shares into `podatki/rocni.json` and pruning expired ones.

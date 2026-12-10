@@ -1,7 +1,7 @@
 # Goriški napovednik
 
 Koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej.
-Stran: https://tsunekazu.github.io/goriski-napovednik/
+Stran: https://goradar.eu/
 
 ## Kako deluje (0 € samodejno)
 
