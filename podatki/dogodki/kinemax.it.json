@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "time": null,
-  "title": "Redni spored",
-  "venue": "Kinemax Gorizia",
-  "city": "GO",
-  "cat": "film",
-  "src": "kinemax.it",
-  "sub": "Hexe: Il regno delle streghe 17:00 · Succedera' questa notte 17:40, 20:30 · Scrooge e gli spiriti del natale (ebenezer) 18:10 · Mustang 20:00 · La notte delle fragole 20:40",
-  "url": "https://www.kinemax.it/orari.php",
-  "regular": true
- },
- {
   "date": "2026-12-10",
   "time": null,
   "title": "Redni spored",
@@ -19,7 +7,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 17:40, 20:15 · I swear – È piú forte di me 18:00 · Il caso marie-claire 18:00, 20:30 · Sulle ali dell'amicizia 20:30",
+  "sub": "Succedera' questa notte 17:40, 20:15 · Il caso marie-claire 18:00, 20:30 · I swear – È piú forte di me 18:00 · Sulle ali dell'amicizia 20:30",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
@@ -31,7 +19,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 17:40, 20:15 · I swear – È piú forte di me 18:00, 20:20 · Il caso marie-claire 18:00, 20:30",
+  "sub": "Succedera' questa notte 17:40, 20:15 · Il caso marie-claire 18:00, 20:30 · I swear – È piú forte di me 18:00, 20:20",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
@@ -43,7 +31,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 15:45, 17:40, 20:15 · Hexe: Il regno delle streghe 16:00 · Il caso marie-claire 16:00, 18:00, 20:30 · I swear – È piú forte di me 18:00, 20:20",
+  "sub": "Succedera' questa notte 15:45, 17:40, 20:15 · Il caso marie-claire 16:00, 18:00, 20:30 · Hexe: Il regno delle streghe 16:00 · I swear – È piú forte di me 18:00, 20:20",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
@@ -55,7 +43,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 15:45, 17:40, 20:15 · Hexe: Il regno delle streghe 16:00 · Il caso marie-claire 16:00, 18:00, 20:30 · I swear – È piú forte di me 18:00, 20:20",
+  "sub": "Succedera' questa notte 15:45, 17:40, 20:15 · Il caso marie-claire 16:00, 18:00, 20:30 · Hexe: Il regno delle streghe 16:00 · I swear – È piú forte di me 18:00, 20:20",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
@@ -67,7 +55,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 17:40, 20:15 · I swear – È piú forte di me 18:00, 20:20 · Il caso marie-claire 18:00, 20:30",
+  "sub": "Succedera' questa notte 17:40, 20:15 · Il caso marie-claire 18:00, 20:30 · I swear – È piú forte di me 18:00, 20:20",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
@@ -79,7 +67,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 17:40, 20:15 · I swear – È piú forte di me 18:00, 20:20 · Il caso marie-claire 18:00, 20:30",
+  "sub": "Succedera' questa notte 17:40, 20:15 · Il caso marie-claire 18:00, 20:30 · I swear – È piú forte di me 18:00, 20:20",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },

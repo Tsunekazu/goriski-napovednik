@@ -1,0 +1,48 @@
+[
+ {
+  "date": "2026-12-19",
+  "time": "17:00",
+  "title": "Miškina potepanja po Brdih",
+  "venue": "Vila Vipolže",
+  "city": "NG",
+  "cat": "gledalisce",
+  "src": "brda.si",
+  "sub": "Otroška predstava Rudi in čarobni ljubčkomat",
+  "url": "https://www.brda.si/sl/dogodki/2026120909440627/miskina-potepanja-po-brdih/",
+  "ring": true
+ },
+ {
+  "date": "2026-12-25",
+  "time": "20:00",
+  "title": "Božič v Brdih z Mambo Kings",
+  "venue": "Agraria, Dobrovo",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "brda.si",
+  "sub": "Ter DJ Torta",
+  "url": "https://www.brda.si/sl/dogodki/2026111914195722/bozic-v-brdih-z-mambo-kings/",
+  "ring": true
+ },
+ {
+  "date": "2026-12-26",
+  "time": "18:00",
+  "title": "Božični koncert MoPZ Ludvik Zorzut",
+  "venue": "Cerkev Marijinega vnebovzetja, Medana",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "brda.si",
+  "url": "https://www.brda.si/sl/dogodki/2026111914264195/bozicni-koncert-mopz-ludvik-zorzut/",
+  "ring": true
+ },
+ {
+  "date": "2026-12-27",
+  "time": "18:00",
+  "title": "Božični koncert MoPZ Srečko Kumar",
+  "venue": "Cerkev sv. Martina, Šmartno",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "brda.si",
+  "url": "https://www.brda.si/sl/dogodki/2026111914331817/bozicni-koncert-mopz-srecko-kumar/",
+  "ring": true
+ }
+]
