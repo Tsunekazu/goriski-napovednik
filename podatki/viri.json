@@ -284,6 +284,37 @@
   "how": "Vseslovenski koledar; zamuja za organizatorji."
  },
  {
+  "key": "sigic.si",
+  "name": "SIGIC",
+  "url": "https://www.sigic.si/koledar-dogodkov.html?location=Nova+gorica",
+  "side": "SI",
+  "zone": "core",
+  "type": "aggregator",
+  "cats": [
+   "glasba",
+   "gledalisce"
+  ],
+  "fetch": "sigic",
+  "status": "active",
+  "prio": 3,
+  "how": "Slovenski glasbenoinformacijski center; koledar po mesecih za vso Slovenijo, filtriraj kraj."
+ },
+ {
+  "key": "centralala.si",
+  "name": "Centralala",
+  "url": "https://www.centralala.si/koledar-dogodkov/",
+  "side": "SI",
+  "zone": "core",
+  "type": "aggregator",
+  "cats": [
+   "glasba"
+  ],
+  "fetch": "centralala",
+  "status": "active",
+  "prio": 3,
+  "how": "Koledar koncertov improvizirane, jazz in eksperimentalne glasbe; filtriraj kraj."
+ },
+ {
   "key": "kulturnidom.it",
   "name": "Kulturni dom Gorica",
   "url": "https://kulturnidom.it/eventi/",

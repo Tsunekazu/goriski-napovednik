@@ -14,7 +14,7 @@
   "date": "2026-12-12",
   "time": "18:00",
   "title": "Koncert vokalnega kvarteta Elinor: Enkrat še, srce",
-  "venue": "Velika dvorana občinske palače v Novi Gorici",
+  "venue": "Velika dvorana občinske palače Nova Gorica",
   "city": "NG",
   "cat": "glasba",
   "src": "turizem-novagorica-vipavskadolina.si",
@@ -24,21 +24,11 @@
   "date": "2026-12-13",
   "time": "17:00",
   "title": "Za počit veselo na kubik (abonma komedij): Primorske zdrahe",
-  "venue": "Dvorana Mladinskega centra Vrtojba",
+  "venue": "Mladinski center Vrtojba",
   "city": "NG",
   "cat": "gledalisce",
   "src": "turizem-novagorica-vipavskadolina.si",
   "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-13/2026112511290218/za-pocit-veselo-na-kubik-abonma-komedij:-primorske-zdrahe/"
- },
- {
-  "date": "2026-12-15",
-  "time": "18:00",
-  "title": "Muzejski torkov večer: Jubilejna 50. številka zbornika Goriški letnik",
-  "venue": "Grad Kromberk",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "turizem-novagorica-vipavskadolina.si",
-  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-15/2026113015132934/muzejski-torkov-vecer:-jubilejna-50-stevilka-zbornika-goriski-letnik/"
  },
  {
   "date": "2026-12-19",
@@ -51,6 +41,26 @@
   "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-19/2026120914081340/predstava:-mirko-in-carobne-lucke-ter-prihod-bozicka/"
  },
  {
+  "date": "2026-12-20",
+  "time": "18:00",
+  "title": "Valovi prazničnih melodij",
+  "venue": "Športni center Šempeter-Vrtojba",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-20/2026111809352588/valovi-praznicnih-melodij/"
+ },
+ {
+  "date": "2026-12-27",
+  "time": "20:30",
+  "title": "Parni Valjak v Novi Gorici",
+  "venue": "Kidričeva ulica",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-27/2026120708344482/parni-valjak-v-novi-gorici/"
+ },
+ {
   "date": "2026-12-28",
   "time": "20:30",
   "title": "90’s Special & Gigi D’Agostino Tribute v Novi Gorici",
@@ -58,7 +68,17 @@
   "city": "NG",
   "cat": "glasba",
   "src": "turizem-novagorica-vipavskadolina.si",
-  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-28/2026120708400790/90’s-special-&amp;-gigi-d’agostino-tribute-v-novi-gorici/"
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-28/2026120708400790/90’s-special-&-gigi-d’agostino-tribute-v-novi-gorici/"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "20:30",
+  "title": "Flirrt v Novi Gorici",
+  "venue": "Kidričeva ulica",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-29/2026120708355354/flirrt-v-novi-gorici/"
  },
  {
   "date": "2026-12-30",
@@ -69,5 +89,35 @@
   "cat": "gledalisce",
   "src": "turizem-novagorica-vipavskadolina.si",
   "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-30/2026120914243199/predstava-za-otroke:-praznicna-dezela-zim-bim-bim-ter-prihod-dedka-mraza/"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "20:30",
+  "title": "Vasco Rossi v Novi Gorici",
+  "venue": "Kidričeva ulica",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-30/2026120708375787/vasco-rossi-v-novi-gorici/"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "22:00",
+  "title": "Silvestrovanje z Vilijem Resnikom",
+  "venue": "Kidričeva ulica",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2026-12-31/2026120708415356/silvestrovanje-z-vilijem-resnikom/"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "18:00",
+  "title": "Romantico Acustico v Novi Gorici",
+  "venue": "Kidričeva ulica",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "turizem-novagorica-vipavskadolina.si",
+  "url": "https://dogodki.turizem-novagorica-vipavskadolina.si/sl/koledar-dogodkov/2027-01-01/2026120708430514/romantico-acustico-v-novi-gorici/"
  }
 ]

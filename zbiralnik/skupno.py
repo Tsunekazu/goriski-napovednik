@@ -18,8 +18,9 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 # Območje. Okolico (Brda, Krmin, Gradišče ...) označimo z ring=True (na strani privzeto skrita za stikalom Okolica).
 INCLUDE_RING = True
 SI_CORE = ["nova gorica", "novi gorici", "solkan", "kromberk", "rožna dolina", "šempeter", "vrtojba", "branik", "prvačina", "šempas",
-           "osek", "vitovlje", "ozeljan", "grgar", "ravnica", "banjšice", "trnovo", "lokve", "čepovan", "lokovec", "ajševica",
-           "loke", "stara gora", "dornberk", "gradišče nad prvačino", "zalošče", "saksid", "pristava"]
+           "osek", "vitovlje", "ozeljan", "grgar", "ravnica pri novi gorici", "banjšice", "trnovo pri gorici", "lokve", "čepovan",
+           "lokovec", "ajševica", "loke pri novi gorici", "stara gora", "dornberk", "gradišče nad prvačino", "zalošče", "saksid",
+           "pristava pri novi gorici"]
 IT_CORE = ["gorizia", "gorica", "gorici", "štandrež", "standrez", "sant'andrea", "pevma", "piuma", "podgora", "piedimonte",
            "ločnik", "lucinico", "oslavje", "oslavia", "straccis"]
 SI_RING = ["renče", "vogrsko", "bukovica", "volčja draga", "bilje", "miren", "orehovlje", "kostanjevica na krasu", "opatje selo",
@@ -27,9 +28,38 @@ SI_RING = ["renče", "vogrsko", "bukovica", "volčja draga", "bilje", "miren", "
 IT_RING = ["cormons", "cormòns", "krmin", "gradisca", "gradišče", "mossa", "san floriano", "števerjan", "savogna", "sovodnje",
            "farra", "doberdò", "doberdob", "capriva", "romans", "sagrado"]
 
+_AMBIG_RX = {
+    "brda": r"brda(?!\s+pri\b)",
+    "šmartno": r"šmartno(?!\s+(?:pri|ob|na|pod|v\s+rožni)\b)",
+    "gradišče": r"gradišče(?!\s+(?:pri|nad|pod|v)\b)",
+}
+
 
 def _rx(words):
-    return re.compile(r"(?<!\w)(" + "|".join(re.escape(w) for w in words) + r")(?!\w)", re.I)
+    return re.compile(r"(?<!\w)(" + "|".join(_AMBIG_RX.get(w, re.escape(w)) for w in words) + r")(?!\w)", re.I)
+
+
+OUTSIDE_RX = re.compile(
+    r"(?<!\w)(?:"
+    r"ljubljana|ljubljani|maribor|mariboru|celje|celju|kranj|kranju|koper|kopru|capodistria|piran|piranu|izola|izoli|"
+    r"portorož|portorožu|novo mesto|novem mestu|velenje|velenju|ptuj|ptuju|murska sobota|murski soboti|"
+    r"slovenj gradec|slovenj gradcu|škofja loka|škofji loki|kamnik|kamniku|domžale|domžalah|vrhnika|vrhniki|"
+    r"postojna|postojni|sežana|sežani|ajdovščina|ajdovščini|vipava|vipavi|cerkno|cerknem|tolmin|tolminu|"
+    r"kobarid|kobaridu|bovec|bovcu|idrija|idriji|gornja radgona|gornji radgoni|zagorje|zagorju|trbovlje|trbovljah|"
+    r"krško|krškem|brežice|brežicah|kočevje|kočevju|jesenice|jesenicah|bled|bledu|bohinj|bohinju|"
+    r"radovljica|radovljici|litija|litiji|babno polje|novi sad|praga|zagreb|beograd|wien|vienna|graz|"
+    r"trieste|trst|trstu|udine|videm|vidmu|monfalcone|tržič|tržiču|staranzano|ronchi dei legionari|grado|gradež|"
+    r"palmanova|cividale|čedad|pordenone|aquileia|san canzian|turriaco|fiumicello|cervignano|"
+    r"venezia|benetke|milano|roma|bologna|padova|"
+    r"1000|2000|3000|4000|6000|8000|9000|5220|5222|5230|5270|5271|5280|5282"
+    r")(?!\w)",
+    re.I,
+)
+
+
+def is_outside(text):
+    """Vrne True, če besedilo omenja kraj ali poštno številko zunaj našega območja."""
+    return bool(OUTSIDE_RX.search(text or ""))
 
 
 _SI, _IT, _SIR, _ITR = _rx(SI_CORE), _rx(IT_CORE), _rx(SI_RING), _rx(IT_RING)
@@ -40,6 +70,8 @@ def area_zone(text):
     Slovensko stran preverimo prvo, ker 'Nova Gorica' vsebuje 'Gorica'; okolico pred Gorico,
     ker italijanski naslovi končajo s pokrajino (npr. 'Cormòns, Gorizia')."""
     t = text or ""
+    if is_outside(t):
+        return None, False
     if _SI.search(t):
         return "NG", False
     if _SIR.search(t):
@@ -106,7 +138,8 @@ def clean(s):
 
 
 ACRONYMS = {"SNG", "SSG", "KUD", "KD", "KC", "SKD", "SKRD", "ZSKD", "ZKD", "DJ", "FVG", "GO!", "UK", "USA", "LP", "MC", "TV", "EU",
-            "ARCI", "RAI", "NATO", "AI", "ZSKP", "TIC", "GO", "NG", "KGBL", "BBC", "CD", "EP", "VIP", "DIY", "JSKD", "EZTS", "GECT"}
+            "ARCI", "RAI", "NATO", "AI", "ZSKP", "TIC", "GO", "NG", "KGBL", "BBC", "CD", "EP", "VIP", "DIY", "JSKD", "EZTS", "GECT",
+            "PGŠ", "GŠ", "MONG", "ESFAA", "APS"}
 LOWER_SHORT = {"of", "in", "on", "at", "to", "by", "or", "as", "an", "di", "da", "de", "ed", "il", "la", "le", "lo", "li", "un",
                "su", "al", "na", "za", "po", "ob", "od", "do", "iz", "ki", "pa", "se", "si", "je", "ni", "ne", "so", "bo", "bi",
                "ta", "to", "te", "ti", "et", "du", "au", "en", "el"}
@@ -269,17 +302,19 @@ def price_from(text):
 # ——— zvrsti ———
 
 SKIP_RX = re.compile(r"razstav|predstavitev|\bmostra\b|esposizion|delavnic|workshop|laborator|predavanj|conferenz|pogovorn|okrogla miza|tavola rotonda|"
-                     r"predstavitev knjig|presentazione del libro|pohod|maraton|\btek\b|tečaj|\bcorso\b|bazar|sejem|mercatin|"
+                     r"predstavitev knjig|presentazione del libro|zbornik\w*|muzejsk\w*\s+(?:\w+\s+)?večer|pohod|maraton|\btek\b|tečaj|\bcorso\b|bazar|sejem|mercatin|"
                      r"zaključeno za šole|zaključena predstava|šolsk|teatro scuola|pravljičn|bralna|bralni|kviz|quiz|karaoke|"
-                     r"odprtje|inaugurazion|vodstvo|visita guidata|benedizion|spominsk|komemoracij", re.I)
+                     r"odprtje|odprje\b|inaugurazion|vodstvo|visita guidata|benedizion|spominsk|komemoracij|"
+                     r"rezidenc\w*|ne-?nastop|\bodpade\b|\bodpovedano\b|\bannullat[oa]\b|\bcancell?ed\b|kotalkar\w*|drsal\w*", re.I)
 CAT_RX = [
     ("film", re.compile(r"\bfilm|\bkino\b|projekcij|proiezion|\bcinema\b|cineforum|screening|dokumentar", re.I)),
-    ("glasba", re.compile(r"koncert|concert|glasb|\bmusic(?!al)|\bmusica\b|jazz|orkest|orchestr|\bzbor|\bcoro\b|\bcori\b|pevsk|\bband\b|"
-                          r"\blive\b|recital|kvartet|quartet|kvintet|\btrio\b|\bdj\b|rock|punk|metal|klapa|\bcanta|akustičn|"
-                          r"kantavtor|cantautor|tribute|sinfoni|simfoni|opera lirica", re.I)),
+    ("glasba", re.compile(r"koncert|concert|glasb|\bmusic(?!al)|\bmusica\b|jazz|orkest|orchestr|\bzbor(?:a|u|om|i|ov|ih|oma|ovsk\w*|ček|čk\w*)?\b|\bcoro\b|\bcori\b|pevsk|\bband\b|"
+                          r"\blive\b|recital|kvartet|quartet|kvintet|\btrio\b|\bdj\b|\brock\b|\brock(?:'n'|n|ovsk)|\bpunk\b|\bpost-?punk\b|"
+                          r"\b(?:heavy|death|black|thrash|doom|prog|nu)?\s*metal\b|\bklap[aeio]\b|\bcanta|akustičn|"
+                          r"kantavtor|cantautor|tribute|sinfoni|simfoni|opera lirica|\bgospel\b|\bmelodij\w*\b|\bacustic[oa]?\b|\bbig\s*band\b", re.I)),
     ("gledalisce", re.compile(r"gledali|predstav[aeo]\b|predstavam|komedij|\bdrama|teatr|teatro|spettacol|\bprosa\b|commedia|musical|muzikal|\bples|"
                               r"danza|\bdance\b|balet|ballett|lutk|burattin|kabaret|cabaret|stand-?up|\bopera\b|operet|monolog|"
-                              r"kamišibaj|improv", re.I)),
+                              r"kamišibaj|\bimprov", re.I)),
 ]
 
 
@@ -311,6 +346,10 @@ VENUES = [
     (r"knjižnic\w* franceta bevka", "Goriška knjižnica Franceta Bevka"),
     (r"palazzo attems", "Palazzo Attems Petzenstein"),
     (r"carinarnic", "Carinarnica"),
+    (r"velik\w*\s+dvoran\w*.*(?:mong|občinsk\w*\s+palač|mestn\w*\s+občin\w*\s+nov\w*\s+goric)", "Velika dvorana občinske palače Nova Gorica"),
+    (r"mladinsk\w*\s+cent\w*.*vrtojb|vrtojb\w*.*mladinsk\w*\s+cent", "Mladinski center Vrtojba"),
+    (r"športn\w*\s+cent\w*.*šempeter|šempeter.*športn\w*\s+cent", "Športni center Šempeter-Vrtojba"),
+    (r"kidričev\w*\s+ulic", "Kidričeva ulica"),
 ]
 VENUES = [(re.compile(p, re.I), n) for p, n in VENUES]
 

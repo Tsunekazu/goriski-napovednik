@@ -1,6 +1,7 @@
 """Bralniki virov. Vsak dobi vnos iz podatki/viri.json in prejšnje dogodke tega vira, vrne seznam dogodkov.
 Ob napaki sprožijo izjemo; zbiralnik takrat obdrži prejšnje podatke."""
 import datetime as dt
+import html
 import re
 import time
 import urllib.parse
@@ -9,8 +10,8 @@ from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
-from .skupno import (MONTH_RX, MONTHS, SKIP_RX, TZ, area_zone, clean, event, get, get_json, guess_cat, guess_year, hhmm, nice_title,
-                     price_from, today, venue_name, window, ymd)
+from .skupno import (MONTH_RX, MONTHS, SKIP_RX, TZ, area_zone, clean, event, get, get_json, guess_cat, guess_year, hhmm, is_outside,
+                     nice_title, price_from, today, venue_name, window, ymd)
 
 
 def soup_of(url, **kw):
@@ -113,7 +114,12 @@ def robin(src, prev):
             sub, desc = label, rest
         title = re.sub(r"^(film|predstava|koncert|gledališka predstava)\s*:?\s+", "", desc.strip(), flags=re.I)
         date, tm = tribe_when(e)
-        out.append(event(src["key"], date, nice_title(title), venue_name(f"{venue} {' '.join(places)}", venue or places[0].title()),
+        place_str = ", ".join(p.title() for p in places)
+        if venue and place_str and place_str.lower() not in venue.lower():
+            fallback_venue = f"{venue[:1].upper() + venue[1:]}, {place_str}"
+        else:
+            fallback_venue = (venue[:1].upper() + venue[1:]) if venue else place_str
+        out.append(event(src["key"], date, nice_title(title), venue_name(f"{venue} {' '.join(places)}", fallback_venue),
                          city, cat, tm, sub, e.get("url"), ring=ring))
     return out
 
@@ -200,8 +206,11 @@ def aa(src, prev):
         cats, loc, summ = val(ev, "CATEGORIES"), val(ev, "LOCATION"), val(ev, "SUMMARY")
         if ical_span_days(ev) > 1 or re.search(r"laborator|scuola|corso", f"{cats} {summ}", re.I):
             continue
+        title_cat = guess_cat(summ, skip=False)
         if re.search(r"cinema", cats, re.I):
             cat = "film"
+        elif title_cat == "glasba" and not re.search(r"teatro|danza|ballet|musical|opera|canzone", summ, re.I):
+            cat = "glasba"
         elif re.search(r"teatro|danza|innesti|ragazzi", cats, re.I):
             cat = "gledalisce"
         else:
@@ -223,7 +232,10 @@ def zskd(src, prev):
         summ, loc = val(ev, "SUMMARY"), val(ev, "LOCATION")
         m = re.match(r"(.*?)\s*\(([^()]*)\)\s*$", summ)
         title, society = (m.group(1), m.group(2)) if m else (summ, "")
-        (city, ring), cat = area_zone(f"{summ} {loc}"), guess_cat(title)
+        city, ring = area_zone(loc)
+        if not city and not is_outside(loc):
+            city, ring = area_zone(summ)
+        cat = guess_cat(title)
         if not city or not cat or ical_span_days(ev) > 1:
             continue
         date, tm = ical_when(ev.get("DTSTART"))
@@ -464,6 +476,11 @@ def kinemax(src, prev):
     return out
 
 
+def _quote_url(url):
+    p = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, urllib.parse.quote(p.path, safe="/:-,;!&'()%"), p.query, p.fragment))
+
+
 def tic(src, prev):
     """TIC Nova Gorica in Vipavska dolina: koledar za celotno obdobje naenkrat (lng=slo), le enodnevni dogodki."""
     start, end = window()
@@ -471,28 +488,176 @@ def tic(src, prev):
     page = BeautifulSoup(get("https://dogodki.turizem-novagorica-vipavskadolina.si/util/ajaxresponse.php?lng=slo",
                              data={"func": "filterCalendar", "dateFrom": fmt(start), "dateTo": fmt(end)},
                              headers={"X-Requested-With": "XMLHttpRequest"}), "html.parser")
-    out = []
+    known = {e["url"]: e for e in prev if e.get("url")}
+    out, fetched = [], 0
     for g in page.select("div.event-grid"):
         a = g.select_one("h2 a[href]")
         dates = re.findall(r"(\d{2})\.(\d{2})\.(\d{4})", txt(g.select_one(".date")))
-        if not a or not dates or len({d for d in dates}) > 1 or "event-type-sport" in g.get("class", []):
+        classes = g.get("class", [])
+        if not a or not dates or len({d for d in dates}) > 1 or "event-type-sport" in classes:
             continue
         loc = txt(g.select_one(".location"))
         title = txt(a)
-        (city, ring), cat = area_zone(loc), guess_cat(title)
-        if not city or not cat:
+        city, ring = area_zone(loc)
+        if not city or SKIP_RX.search(title):
+            continue
+        url = urllib.parse.urljoin("https://dogodki.turizem-novagorica-vipavskadolina.si/", html.unescape(a["href"]))
+        cat = guess_cat(title)
+        if not cat and ("event-type-fun" in classes or "event-type-culture" in classes):
+            if url in known:
+                cat = known[url].get("cat")
+            elif fetched < 20:
+                fetched += 1
+                try:
+                    ds = soup_of(_quote_url(url))
+                    main = ds.select_one("main, .event-detail, .content, article") or ds.body
+                    body = re.sub(r"^Nazaj na dogodke\s*", "", clean(str(main)), flags=re.I)
+                    cat = guess_cat(body[:600])
+                except Exception:
+                    cat = None
+                time.sleep(0.25)
+        if not cat:
             continue
         d = dates[0]
         hm = re.search(r"(\d{1,2}):(\d{2})", txt(g.select_one(".hour")))
         out.append(event(src["key"], ymd(d[2], d[1], d[0]), nice_title(title), venue_name(loc, loc.split(",")[0]), city, cat,
-                         hhmm(*hm.groups()) if hm else None, None,
-                         urllib.parse.urljoin("https://dogodki.turizem-novagorica-vipavskadolina.si/", a["href"]), ring=ring))
+                         hhmm(*hm.groups()) if hm else None, None, url, ring=ring))
+    return out
+
+
+def _clean_sigic_url(href, fallback):
+    if not href or not href.startswith("http"):
+        return fallback
+    m = re.match(r"^(https?://(?:www\.)?facebook\.com/events/\d+/?)", href)
+    return m.group(1) if m else href
+
+
+def sigic(src, prev):
+    """SIGIC: vseslovenski koledar po mesecih; filtriramo naše območje in odstranimo podvojene vnose."""
+    start, end = window()
+    t = today()
+    raw = []
+    for m in range(4):
+        if m:
+            time.sleep(0.3)
+        page = soup_of(f"https://www.sigic.si/koledar-dogodkov.html?month_add={m}&id_events_genres=0&location=")
+        y_fb, m_fb = t.year + (t.month - 1 + m) // 12, (t.month - 1 + m) % 12 + 1
+        head = next((txt(el) for el in page.select("div.text-center, h1, h2, h3")
+                     if re.fullmatch(rf"(?:{MONTH_RX})\s+\d{{4}}", txt(el), re.I)), "")
+        ym = re.match(rf"^({MONTH_RX})\s+(\d{{4}})$", head, re.I)
+        year, mon = (int(ym.group(2)), MONTHS[ym.group(1).lower()]) if ym else (y_fb, m_fb)
+        for td in page.select("table.calendar-table td"):
+            dm = re.match(r"(\d{1,2})\.", txt(td.select_one("p.calendar-day")))
+            if not dm:
+                continue
+            date = ymd(year, mon, dm.group(1))
+            if not date or not (start <= date <= end):
+                continue
+            for p in td.select("p.calendar-event"):
+                sp = p.select_one("span.show_tooltip")
+                tip = (sp.get("title") or "") if sp else ""
+                lines = [clean(x) for x in tip.splitlines() if clean(x)]
+                if not lines:
+                    continue
+                title = lines[0]
+                loc_m = re.search(r"Lokacija:\s*(.+)", tip)
+                loc = loc_m.group(1).strip() if loc_m else ""
+                genre_m = re.search(r"Žanr:\s*(.+)", tip)
+                genre = genre_m.group(1).strip() if genre_m else ""
+                city, ring = area_zone(loc)
+                if not city or re.search(r"predavanj|posvet|lecture|conference", genre, re.I) or SKIP_RX.search(title):
+                    continue
+                tm_m = re.search(r"Začetek:\s*(\d{1,2})[.:](\d{2})", tip)
+                tm = hhmm(*tm_m.groups()) if tm_m else None
+                cat = "gledalisce" if (re.search(r"opera|glasbeno gledališče|music theatre", genre, re.I)
+                                       and not re.search(r"koncert|concert", title, re.I)) else "glasba"
+                ext = next((a["href"] for a in p.select("a[href]") if a["href"].startswith("http")), None)
+                url = _clean_sigic_url(ext, src["url"])
+                venue = venue_name(loc, loc.split(",")[0].strip() or loc)
+                raw.append(event(src["key"], date, nice_title(title), venue, city, cat, tm, None, url, ring=ring))
+
+    # SIGIC pogosto objavi isti koncert KD NG dvakrat ob isti uri (kot "GA 26/27: ..." in "Abonma KD NG: ...")
+    by_slot = {}
+    out = []
+    score = lambda e: (0 if "facebook.com" in (e.get("url") or "") else 1,
+                       0 if e["title"].startswith("GA ") else 1, len(e["title"]))
+    for e in raw:
+        if not e.get("time"):
+            out.append(e)
+            continue
+        k = (e["date"], e["time"], e["venue"].lower())
+        if k not in by_slot or score(e) > score(by_slot[k]):
+            by_slot[k] = e
+    return out + list(by_slot.values())
+
+
+def _centralala_month(src, y, mth):
+    """Prebere en mesec s koledarja Centralala prek EventON AJAX."""
+    d = get_json(
+        "https://www.centralala.si/wp-admin/admin-ajax.php",
+        data={
+            "action": "the_ajax_hook",
+            "current_month": str(mth),
+            "current_year": str(y),
+            "direction": "none",
+            "shortcode[cal_id]": "evcal_calendar",
+        },
+        headers={"X-Requested-With": "XMLHttpRequest"},
+    )
+    page = BeautifulSoup(d.get("content") or "", "html.parser")
+    out = []
+    for ev in page.select("div.eventon_list_event"):
+        t_el = ev.select_one(".evcal_event_title")
+        if not t_el:
+            continue
+        title = clean(t_el.get_text())
+        if not title or SKIP_RX.search(title):
+            continue
+        loc_row = ev.select_one(".evo_location")
+        loc_name = txt(ev.select_one(".evo_location_name"))
+        loc_full = re.sub(r"^Lokacija\s*", "", txt(loc_row), flags=re.I) if loc_row else loc_name
+        city, ring = area_zone(loc_full)
+        if not city:
+            continue
+        parts = (ev.get("data-time") or "").split("-")
+        if not parts or not parts[0].isdigit():
+            continue
+        st = dt.datetime.fromtimestamp(int(parts[0]), dt.timezone.utc)
+        if len(parts) >= 2 and parts[1].isdigit():
+            en = dt.datetime.fromtimestamp(int(parts[1]), dt.timezone.utc)
+            if (en.date() - st.date()).days > 4:
+                continue
+        date = st.date().isoformat()
+        tm = st.strftime("%H:%M")
+        tm = None if tm == "00:00" else tm
+        cat = guess_cat(title, "glasba")
+        if not cat:
+            continue
+        perma = next((a["href"] for a in ev.select("a[href]") if "centralala.si/events/" in a.get("href", "")), None)
+        url = re.sub(r"^http://", "https://", perma) if perma else src["url"]
+        venue = venue_name(loc_full, loc_name or loc_full.split(",")[0].strip())
+        out.append(event(src["key"], date, nice_title(title), venue, city, cat, tm, None, url, ring=ring))
+    return out
+
+
+def centralala(src, prev):
+    """Centralala: koledar koncertov improvizirane, jazz in eksperimentalne glasbe."""
+    start, end = window()
+    out, t = [], today()
+    for i in range(4):
+        if i:
+            time.sleep(0.3)
+        y, mth = t.year + (t.month - 1 + i) // 12, (t.month - 1 + i) % 12 + 1
+        for e in _centralala_month(src, y, mth):
+            if start <= e["date"] <= end:
+                out.append(e)
     return out
 
 
 TRIBE = {"kulturnidom.it": kdgo, "robin.si": robin}
 ICAL = {"artistiassociatigorizia.it": aa, "zskd.eu": zskd, "scopri.gorizia.it": scopri}
-OWN = {"kdng": kdng, "sng": sng, "mostovna": mostovna, "bratuz": bratuz, "verdi": verdi, "kinemax": kinemax, "tic": tic}
+OWN = {"kdng": kdng, "sng": sng, "mostovna": mostovna, "bratuz": bratuz, "verdi": verdi, "kinemax": kinemax, "tic": tic,
+       "sigic": sigic, "centralala": centralala}
 
 
 def reader(src):

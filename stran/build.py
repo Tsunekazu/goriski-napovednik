@@ -43,16 +43,34 @@ def words(e):
     return {w for w in norm(e["title"]).split() if len(w) >= 5 and w not in COMMON}
 
 
+def mins(t):
+    if not t or ":" not in t:
+        return None
+    h, m = t.split(":", 1)
+    return int(h) * 60 + int(m) if h.isdigit() and m.isdigit() else None
+
+
+def times_close(k, e, tol=90):
+    mk, me = mins(k.get("time")), mins(e.get("time"))
+    return mk is None or me is None or abs(mk - me) <= tol
+
+
 def same(k, e):
     """Moč ujemanja dveh dogodkov z različnih virov (0 = različna dogodka)."""
     if k["date"] != e["date"] or k.get("src") == e.get("src") or k.get("regular") or e.get("regular"):
         return 0
     tk, te = norm(k["title"]), norm(e["title"])
     times_ok = not k.get("time") or not e.get("time") or k["time"] == e["time"]
-    if times_ok and (tk[:18] == te[:18] or (min(len(tk), len(te)) >= 5 and (tk.startswith(te) or te.startswith(tk)))):
+    same_side = k.get("city") == e.get("city") and k.get("cat") == e.get("cat")
+    title_match = (
+        tk[:18] == te[:18]
+        or (min(len(tk), len(te)) >= 5 and (tk.startswith(te) or te.startswith(tk)))
+        or (same_side and min(len(tk), len(te)) >= 8 and (tk in te or te in tk))
+    )
+    if times_ok and title_match:
         return 3
     if norm(k["venue"]) == norm(e["venue"]):
-        if times_ok and words(k) & words(e):
+        if times_close(k, e) and (title_match or words(k) & words(e)):
             return 2
         if k.get("time") and k["time"] == e.get("time"):
             return 1
