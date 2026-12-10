@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Goriški napovednik · Nova Gorica &amp; Gorizia</title>
+<title>GO Radar · Nova Gorica &amp; Gorizia</title>
 <meta name="description" content="Koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej. Concerti, spettacoli e proiezioni a Gorizia e Nova Gorica.">
 <meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111312" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://goradar.eu/">
 <meta property="og:url" content="https://goradar.eu/">
-<meta property="og:title" content="Goriški napovednik · Nova Gorica &amp; Gorizia">
+<meta property="og:title" content="GO Radar · Nova Gorica &amp; Gorizia">
 <meta property="og:description" content="Koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej. Concerti, spettacoli e proiezioni a Gorizia e Nova Gorica.">
 <meta property="og:locale" content="sl_SI">
 <meta property="og:locale:alternate" content="it_IT">
@@ -1035,8 +1035,8 @@ button, input { font: inherit; color: inherit; }
 
 <header class="mast wrap">
   <div class="brand">
-    <h1 class="logo" id="logo">Goriški <span class="sub-word">napovednik</span></h1>
-    <p class="claim" id="claim">Koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej.</p>
+    <h1 class="logo" id="logo">GO <span class="sub-word">Radar</span></h1>
+    <p class="claim" id="claim">Goriški napovednik — koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej.</p>
   </div>
   <div class="mast-side">
     <div class="mast-tools">
@@ -1115,9 +1115,9 @@ const LEVELS = 6;
 
 const I18N = {
   sl: {
-    pageTitle: "Goriški napovednik · Nova Gorica & Gorizia",
-    logo: ["Goriški", "napovednik"],
-    claim: "Koncerti, predstave in projekcije v Novi Gorici in Gorici — vse na enem mestu, od danes naprej.",
+    pageTitle: "GO Radar · Goriški napovednik",
+    logo: ["GO", "Radar"],
+    claim: "Goriški napovednik — koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej.",
     wd: ["ned", "pon", "tor", "sre", "čet", "pet", "sob"],
     wdFull: ["nedelja", "ponedeljek", "torek", "sreda", "četrtek", "petek", "sobota"],
     mon: ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "avg", "sep", "okt", "nov", "dec"],
@@ -1147,7 +1147,7 @@ const I18N = {
     emptyBody: q => q ? `Za iskanje »${q}« ni napovedanih dogodkov v trenutnem izboru.` : "V trenutnem izboru filtrov ni napovedanih dogodkov.",
     reset: "Ponastavi filtre",
     horizonTitle: "Konec trimesečnega obzorja",
-    horizonP1: (d, m, y) => `Napovednik gleda tri mesece naprej, do ${d}. ${m}. ${y}.`,
+    horizonP1: (d, m, y) => `GO Radar gleda tri mesece naprej, do ${d}. ${m}. ${y}.`,
     horizonP2: "Prizorišča objavljajo program sproti, zato se prihodnji tedni samodejno polnijo vsako noč.",
     srcHead: "Viri",
     srcLead: "Dogodke samodejno zbiramo s spletnih strani teh prizorišč in koledarjev:",
@@ -1169,9 +1169,9 @@ const I18N = {
     }
   },
   it: {
-    pageTitle: "Agenda Gorizia · Nova Gorica",
-    logo: ["Agenda", "Gorizia · NG"],
-    claim: "Concerti, spettacoli e proiezioni a Gorizia e Nova Gorica — tutto in un unico posto, da oggi in poi.",
+    pageTitle: "GO Radar · Agenda Gorizia & Nova Gorica",
+    logo: ["GO", "Radar"],
+    claim: "Agenda Gorizia & Nova Gorica — concerti, spettacoli e proiezioni, da oggi in poi.",
     wd: ["dom", "lun", "mar", "mer", "gio", "ven", "sab"],
     wdFull: ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"],
     mon: ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"],
@@ -1201,7 +1201,7 @@ const I18N = {
     emptyBody: q => q ? `Nessun evento trovato per «${q}» con i filtri attuali.` : "Nessun evento in programma con i filtri attuali.",
     reset: "Azzera filtri",
     horizonTitle: "Fine orizzonte (3 mesi)",
-    horizonP1: (d, m, y) => `Il calendario guarda tre mesi avanti, fino al ${d}/${m}/${y}.`,
+    horizonP1: (d, m, y) => `GO Radar guarda tre mesi avanti, fino al ${d}/${m}/${y}.`,
     horizonP2: "Teatri e sale pubblicano il programma gradualmente: le prossime settimane si aggiornano automaticamente ogni notte.",
     srcHead: "Fonti",
     srcLead: "Gli eventi vengono raccolti automaticamente dai siti di questi spazi e calendari:",
@@ -1609,9 +1609,9 @@ function downloadICS(e) {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Goriski Napovednik//SI",
+    "PRODID:-//GO Radar//goradar.eu//EU",
     "BEGIN:VEVENT",
-    `UID:gn-${ymd}-${e._id}@goriski-napovednik`,
+    `UID:gr-${ymd}-${e._id}@goradar.eu`,
     dtStart,
     dtEnd,
     `SUMMARY:${icsEsc(e.title)}`,

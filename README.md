@@ -1,4 +1,4 @@
-# Goriški napovednik
+# GO Radar — Goriški napovednik
 
 Koncerti, predstave in projekcije v Novi Gorici in Gorici, od danes naprej.
 Stran: https://goradar.eu/

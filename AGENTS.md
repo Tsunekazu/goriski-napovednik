@@ -1,4 +1,4 @@
-# Goriški napovednik — Agent Refresh Guide (Hydrogen / AI Assistant)
+# GO Radar (Goriški napovednik) — Agent Refresh Guide (Hydrogen / AI Assistant)
 
 When Jure opens this repo and says **"refresh"**, **"update"**, **"osveži"**, or pastes events/flyers/links from Facebook or Instagram, follow this exact checklist.
 
