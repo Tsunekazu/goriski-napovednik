@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": null,
-  "title": "Redni spored",
-  "venue": "Kinemax Gorizia",
-  "city": "GO",
-  "cat": "film",
-  "src": "kinemax.it",
-  "sub": "Succedera' questa notte 20:15 · I swear – È piú forte di me 20:20 · Il caso marie-claire 20:30",
-  "url": "https://www.kinemax.it/orari.php",
-  "regular": true
- },
- {
   "date": "2026-12-12",
   "time": null,
   "title": "Redni spored",
@@ -19,7 +7,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Succedera' questa notte 15:45, 17:40, 20:15 · Il caso marie-claire 16:00, 18:00, 20:30 · Hexe: Il regno delle streghe 16:00 · I swear – È piú forte di me 18:00, 20:20",
+  "sub": "Succedera' questa notte 20:15 · I swear – È piú forte di me 20:20 · Il caso marie-claire 20:30",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
