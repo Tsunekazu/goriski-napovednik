@@ -1,37 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "17:00",
-  "title": "»Natale a Hollywood (Božič v Hollywoodu).",
-  "venue": "Kulturni dom Gorica",
-  "city": "GO",
-  "cat": "glasba",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/gorica-kulturni-dom-koncert-natale-a-hollywood-bozic-v-hollywoodu/"
- },
- {
-  "date": "2026-12-12",
-  "time": "18:00",
-  "title": "Enkrat še, srce",
-  "venue": "Velika dvorana občinske palače Nova Gorica",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "robin.si",
-  "sub": "Koncert vokalnega kvarteta Elinor",
-  "url": "https://www.robin.si/dogodek/nova-gorica-velika-dvorana-mong-koncert-vokalnega-kvarteta-elinor-enkrat-se-srce/"
- },
- {
-  "date": "2026-12-12",
-  "time": "19:00",
-  "title": "Penziči",
-  "venue": "Kulturni dom, Deskle",
-  "city": "NG",
-  "cat": "gledalisce",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/deskle-kulturni-dom-predstava-penzici/",
-  "ring": true
- },
- {
   "date": "2026-12-13",
   "time": "17:00",
   "title": "Primorske zdrahe",

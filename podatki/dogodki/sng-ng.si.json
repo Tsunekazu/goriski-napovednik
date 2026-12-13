@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "10:30",
-  "title": "Hišica iz kock",
-  "venue": "SNG Nova Gorica",
-  "city": "NG",
-  "cat": "gledalisce",
-  "src": "sng-ng.si",
-  "sub": "Po motivih Ele Peroci · Mali oder",
-  "url": "https://www.sng-ng.si/sl/repertoar/drugi-dogodki/hisica-iz-kock/"
- },
- {
-  "date": "2026-12-12",
-  "time": "18:00",
-  "title": "Usje se je dalu",
-  "venue": "SNG Nova Gorica",
-  "city": "NG",
-  "cat": "gledalisce",
-  "src": "sng-ng.si",
-  "sub": "Tereza Gregorič, Borut Petrović, Jakob Šfiligoj · Komedija · Veliki oder",
-  "url": "https://www.sng-ng.si/sl/repertoar/arhiv-predstav/usje-se-je-dalu/"
- },
- {
   "date": "2026-12-15",
   "time": "20:00",
   "title": "Marija Stuart",
