@@ -22,6 +22,17 @@
   "url": "https://kulturnidom.it/evento/volare-con-domenico-modugno-goriski-grad/"
  },
  {
+  "date": "2026-12-20",
+  "time": "11:00",
+  "title": "Christmas (is no border) Magic",
+  "venue": "Kulturni dom Gorica",
+  "city": "GO",
+  "cat": "gledalisce",
+  "src": "kulturnidom.it",
+  "sub": "Komigo baby",
+  "url": "https://kulturnidom.it/evento/christmas-is-no-border-magic-komigo-baby/"
+ },
+ {
   "date": "2026-12-21",
   "time": "20:00",
   "title": "Brezmejni rock",
@@ -64,5 +75,16 @@
   "src": "kulturnidom.it",
   "sub": "Goriški grad – nagrajevanja",
   "url": "https://kulturnidom.it/evento/35-anni-senza-battere-ciglio-goriski-grad-nagrajevanja/"
+ },
+ {
+  "date": "2027-03-15",
+  "time": "20:00",
+  "title": "Art",
+  "venue": "Kulturni dom Gorica",
+  "city": "GO",
+  "cat": "gledalisce",
+  "src": "kulturnidom.it",
+  "sub": "Abonma SSG",
+  "url": "https://kulturnidom.it/evento/art-abonma-ssg/"
  }
 ]
