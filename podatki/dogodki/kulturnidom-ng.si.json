@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "time": "19:00",
-  "title": "TV Poper v živo",
-  "venue": "Kulturni dom Nova Gorica",
-  "city": "NG",
-  "cat": "gledalisce",
-  "src": "kulturnidom-ng.si",
-  "sub": "Velika dvorana",
-  "url": "https://kulturnidom-ng.si/events/tv-poper-v-zivo-3/"
- },
- {
   "date": "2026-12-15",
   "time": "20:15",
   "title": "Nič ni, kot se zdi (2026)",
@@ -54,6 +43,18 @@
   "src": "kulturnidom-ng.si",
   "sub": "Mala dvorana",
   "url": "https://kulturnidom-ng.si/events/presveto-srce-njegovemu-kraljestvu-ne-bo-konca-2026/",
+  "price": "4,50–5,50 €"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "17:30",
+  "title": "Presveto srce – Njegovemu kraljestvu ne bo konca (2026)",
+  "venue": "Kulturni dom Nova Gorica",
+  "city": "NG",
+  "cat": "film",
+  "src": "kulturnidom-ng.si",
+  "sub": "Mala dvorana",
+  "url": "https://kulturnidom-ng.si/events/presveto-srce-njegovemu-kraljestvu-ne-bo-konca-2026-2/",
   "price": "4,50–5,50 €"
  },
  {

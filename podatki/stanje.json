@@ -1,68 +1,58 @@
 {
  "kulturnidom-ng.si": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 9,
-  "error": "0 dogodkov, prej jih je bilo več: morda se je stran spremenila",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 9
  },
  "sng-ng.si": {
-  "ok": "2026-12-14T18:41+01:00",
-  "n": 6
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 23
  },
  "mostovna.com": {
-  "ok": "2026-12-14T18:41+01:00",
-  "n": 0
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 1
  },
  "zkdng.si": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 0
  },
  "turizem-novagorica-vipavskadolina.si": {
-  "ok": "2026-12-14T18:41+01:00",
-  "n": 13
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 12
  },
  "robin.si": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 6,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 4
  },
  "kulturnidom.it": {
-  "ok": "2026-12-14T18:41+01:00",
-  "n": 8
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 7
  },
  "centerbratuz.org": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 18,
-  "error": "0 dogodkov, prej jih je bilo več: morda se je stran spremenila",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 18
  },
  "kinemax.it": {
-  "ok": "2026-12-14T18:41+01:00",
-  "n": 3
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 8
  },
  "teatroverdi.gorizia.it": {
-  "ok": "2026-12-14T18:41+01:00",
+  "ok": "2026-12-15T22:50+01:00",
   "n": 12
  },
  "artistiassociatigorizia.it": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 16,
-  "error": "0 dogodkov, prej jih je bilo več: morda se je stran spremenila",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 16
  },
  "zskd.eu": {
-  "ok": "2026-12-14T18:41+01:00",
+  "ok": "2026-12-15T22:50+01:00",
   "n": 1
  },
  "zskp.eu": {
-  "ok": "2026-12-14T18:41+01:00",
+  "ok": "2026-12-15T22:50+01:00",
   "n": 0
  },
  "scopri.gorizia.it": {
-  "ok": "2026-12-14T18:41+01:00",
+  "ok": "2026-12-15T22:50+01:00",
   "n": 1
  },
  "glasbena-sola.si": {
@@ -204,15 +194,11 @@
   "hash": "58cd01216922a717"
  },
  "sigic.si": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 11,
-  "error": "0 dogodkov, prej jih je bilo več: morda se je stran spremenila",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 11
  },
  "centralala.si": {
-  "ok": "2026-12-13T17:12+01:00",
-  "n": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "failed": "2026-12-14T18:41+01:00"
+  "ok": "2026-12-15T22:50+01:00",
+  "n": 0
  }
 }
