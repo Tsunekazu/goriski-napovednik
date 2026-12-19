@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "time": "20:30",
-  "title": "Volare con domenico Modugno",
-  "venue": "Kulturni dom Gorica",
-  "city": "GO",
-  "cat": "glasba",
-  "src": "kulturnidom.it",
-  "sub": "Goriški grad",
-  "url": "https://kulturnidom.it/evento/volare-con-domenico-modugno-goriski-grad/"
- },
- {
   "date": "2026-12-20",
   "time": "11:00",
   "title": "Christmas (is no border) Magic",
@@ -31,6 +20,29 @@
   "src": "kulturnidom.it",
   "sub": "Blek Panters & Bališ",
   "url": "https://kulturnidom.it/evento/brezmejni-rock-blek-panters-balis/"
+ },
+ {
+  "date": "2027-01-07",
+  "time": "20:30",
+  "title": "Christmas sky",
+  "venue": "Kulturni dom Gorica",
+  "city": "GO",
+  "cat": "glasba",
+  "src": "kulturnidom.it",
+  "sub": "Freevoices in concert",
+  "url": "https://kulturnidom.it/evento/christmas-sky-freevoices-in-concert/"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "19:00",
+  "title": "Prišli so, prišli",
+  "venue": "Kulturni dom Gorica",
+  "city": "GO",
+  "cat": "glasba",
+  "src": "kulturnidom.it",
+  "sub": "Akademska folklorna skupina France Marolt",
+  "url": "https://kulturnidom.it/evento/prisliso-prisli-akademska-folklorna-skupina-france-marolt/",
+  "ring": true
  },
  {
   "date": "2027-01-18",
