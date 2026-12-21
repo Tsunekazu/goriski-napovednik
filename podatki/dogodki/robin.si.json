@@ -1,47 +1,5 @@
 [
  {
-  "date": "2026-12-20",
-  "time": "11:00",
-  "title": "Čarodejska predstava Božična magija v Kulturnem domu Gorica",
-  "venue": "Kulturni dom Gorica",
-  "city": "GO",
-  "cat": "gledalisce",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/gorica-kulturni-dom-carodejska-predstava-bozicna-magija-v-kulturnem-domu-gorica/"
- },
- {
-  "date": "2026-12-20",
-  "time": "18:00",
-  "title": "Rudi in čarobni ljubčkomat",
-  "venue": "Grajska dvorana, Ozeljan",
-  "city": "NG",
-  "cat": "gledalisce",
-  "src": "robin.si",
-  "sub": "Praznična predstava",
-  "url": "https://www.robin.si/dogodek/ozeljan-grajska-dvorana-praznicna-predstava-rudi-in-carobni-ljubckomat/"
- },
- {
-  "date": "2026-12-20",
-  "time": "18:00",
-  "title": "Valovi prazničnih melodij",
-  "venue": "Športni center Šempeter-Vrtojba",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "robin.si",
-  "url": "https://www.robin.si/dogodek/sempeter-pri-gorici-sportni-center-sempeter-vrtojba-valovi-praznicnih-melodij/"
- },
- {
-  "date": "2026-12-20",
-  "time": "19:00",
-  "title": "božični koncert v Novi Gorici",
-  "venue": "Sostolnica Kristusa Odrešenika, Nova Gorica",
-  "city": "NG",
-  "cat": "glasba",
-  "src": "robin.si",
-  "sub": "Božične simfonije",
-  "url": "https://www.robin.si/dogodek/nova-gorica-sostolnica-kristusa-odresenika-bozicne-simfonije-bozicni-koncert-v-novi-gorici/"
- },
- {
   "date": "2026-12-21",
   "time": "19:45",
   "title": "Bališ in Blek Panters v Kulturnem domu Gorica",
