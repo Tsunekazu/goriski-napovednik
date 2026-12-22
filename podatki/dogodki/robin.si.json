@@ -1,13 +1,35 @@
 [
  {
-  "date": "2026-12-21",
-  "time": "19:45",
-  "title": "Bališ in Blek Panters v Kulturnem domu Gorica",
-  "venue": "Kulturni dom Gorica",
-  "city": "GO",
+  "date": "2026-12-26",
+  "time": "18:00",
+  "title": "Domski koncert s klapo Omiš",
+  "venue": "Kulturni dom, Deskle",
+  "city": "NG",
   "cat": "glasba",
   "src": "robin.si",
-  "sub": "Brezmejni rock",
-  "url": "https://www.robin.si/dogodek/gorica-kulturni-dom-brezmejni-rock-balis-in-blek-panters-v-kulturnem-domu-gorica/"
+  "url": "https://www.robin.si/dogodek/deskle-kulturni-dom-domski-koncert-s-klapo-omis/",
+  "ring": true
+ },
+ {
+  "date": "2026-12-27",
+  "time": "16:00",
+  "title": "Praznična dežela Zim-bim-bim",
+  "venue": "Kulturni dom, Deskle",
+  "city": "NG",
+  "cat": "gledalisce",
+  "src": "robin.si",
+  "url": "https://www.robin.si/dogodek/deskle-kulturni-dom-predstava-praznicna-dezela-zim-bim-bim/",
+  "ring": true
+ },
+ {
+  "date": "2026-12-28",
+  "time": "19:00",
+  "title": "Akustični večer na Zimski terasci",
+  "venue": "Kanal Ob Soči",
+  "city": "NG",
+  "cat": "glasba",
+  "src": "robin.si",
+  "url": "https://www.robin.si/dogodek/kanal-ob-soci-akusticni-vecer-na-zimski-terasci/",
+  "ring": true
  }
 ]

@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-21",
-  "time": "17:30",
-  "title": "Kratki za otroke",
-  "venue": "Kulturni dom Nova Gorica",
-  "city": "NG",
-  "cat": "film",
-  "src": "kulturnidom-ng.si",
-  "sub": "Noč kratkih filmov · Mala dvorana",
-  "url": "https://kulturnidom-ng.si/events/kratki-za-otroke/"
- },
- {
-  "date": "2026-12-21",
-  "time": "19:00",
-  "title": "Kratki za odrasle – ljubljenci evropskih občinstev (ESFAA)",
-  "venue": "Kulturni dom Nova Gorica",
-  "city": "NG",
-  "cat": "film",
-  "src": "kulturnidom-ng.si",
-  "sub": "Noč kratkih filmov · Mala dvorana",
-  "url": "https://kulturnidom-ng.si/events/kratki-za-odrasle-ljubljenci-evropskih-obcinstev-esfaa/"
- },
- {
   "date": "2026-12-22",
   "time": "20:00",
   "title": "Slovesnost ob dnevu samostojnosti in enotnosti",
