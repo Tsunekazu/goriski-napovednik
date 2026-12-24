@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "time": null,
-  "title": "Redni spored",
-  "venue": "Kinemax Gorizia",
-  "city": "GO",
-  "cat": "film",
-  "src": "kinemax.it",
-  "sub": "Nella gioia e nel dolore 17:30, 20:10 · Avengers: Doomsday 17:45, 20:30 · I swear – È piú forte di me 18:00 · Dune - Parte tre 20:20",
-  "url": "https://www.kinemax.it/orari.php",
-  "regular": true
- },
- {
   "date": "2026-12-24",
   "time": null,
   "title": "Redni spored",
@@ -19,7 +7,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "Nella gioia e nel dolore 15:00, 17:30 · Avengers: Doomsday 15:00, 17:45 · I swear – È piú forte di me 15:10 · Dune - Parte tre 17:20",
+  "sub": "Avengers: Doomsday 15:00, 17:45 · Nella gioia e nel dolore 15:00, 17:30 · I swear – È piú forte di me 15:10 · Dune - Parte tre 17:20",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
