@@ -48,18 +48,6 @@
   "ring": true
  },
  {
-  "date": "2027-01-24",
-  "time": "16:00",
-  "title": "Winnie The Pooh Ora abbiamo 6 anni",
-  "venue": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)",
-  "city": "GO",
-  "cat": "gledalisce",
-  "src": "artistiassociatigorizia.it",
-  "sub": "Teatro Ragazzi",
-  "url": "https://www.artistiassociatigorizia.it/events/winnie-the-pooh-cormons-26-27/",
-  "ring": true
- },
- {
   "date": "2027-01-29",
   "time": "21:00",
   "title": "Tartufo",
@@ -141,6 +129,18 @@
   "src": "artistiassociatigorizia.it",
   "sub": "Teatro di Cormons",
   "url": "https://www.artistiassociatigorizia.it/events/argo-cormons-teatro-26-27/",
+  "ring": true
+ },
+ {
+  "date": "2027-03-07",
+  "time": "16:00",
+  "title": "Winnie The Pooh Ora abbiamo 6 anni",
+  "venue": "Nuovo Teatro Comunale - Gradisca d'Isonzo (GO)",
+  "city": "GO",
+  "cat": "gledalisce",
+  "src": "artistiassociatigorizia.it",
+  "sub": "Teatro Ragazzi",
+  "url": "https://www.artistiassociatigorizia.it/events/winnie-the-pooh-cormons-26-27/",
   "ring": true
  },
  {
