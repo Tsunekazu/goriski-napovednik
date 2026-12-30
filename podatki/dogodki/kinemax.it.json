@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-29",
-  "time": null,
-  "title": "Redni spored",
-  "venue": "Kinemax Gorizia",
-  "city": "GO",
-  "cat": "film",
-  "src": "kinemax.it",
-  "sub": "Avengers: Doomsday 15:00, 17:45, 20:30 · Nella gioia e nel dolore 15:30, 18:00 · Salute! 16:00, 20:45 · Bentornati al sud 17:40, 20:15",
-  "url": "https://www.kinemax.it/orari.php",
-  "regular": true
- },
- {
   "date": "2026-12-30",
   "time": null,
   "title": "Redni spored",
@@ -80,6 +68,18 @@
   "cat": "film",
   "src": "kinemax.it",
   "sub": "Bentornati al sud 15:00, 16:50, 20:30 · Angry birds 3 - Terremoto in famiglia. 15:00, 16:45 · La venere elettrica (la vénus électrique) 15:15, 17:30 · Nella gioia e nel dolore 18:30 · Salute! 18:50, 20:50 · Avengers: Doomsday 20:00",
+  "url": "https://www.kinemax.it/orari.php",
+  "regular": true
+ },
+ {
+  "date": "2027-01-05",
+  "time": null,
+  "title": "Redni spored",
+  "venue": "Kinemax Gorizia",
+  "city": "GO",
+  "cat": "film",
+  "src": "kinemax.it",
+  "sub": "Bentornati al sud 15:00, 16:50, 20:30 · Angry birds 3 - Terremoto in famiglia. 15:00, 16:45 · Cambiare l'acqua AI fiori 15:15, 17:40, 20:20 · La venere elettrica (la vénus électrique) 18:30, 20:40 · Salute! 18:50",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  }
