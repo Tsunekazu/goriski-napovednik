@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-30",
-  "time": null,
-  "title": "Redni spored",
-  "venue": "Kinemax Gorizia",
-  "city": "GO",
-  "cat": "film",
-  "src": "kinemax.it",
-  "sub": "Avengers: Doomsday 15:00, 17:45, 20:30 · Nella gioia e nel dolore 15:30, 18:00 · Salute! 16:00, 20:45 · Bentornati al sud 17:40, 20:15",
-  "url": "https://www.kinemax.it/orari.php",
-  "regular": true
- },
- {
   "date": "2026-12-31",
   "time": null,
   "title": "Redni spored",
@@ -19,7 +7,7 @@
   "city": "GO",
   "cat": "film",
   "src": "kinemax.it",
-  "sub": "La venere elettrica (la vénus électrique) 15:50 · Salute! 16:00 · Bentornati al sud 16:10, 17:40 · Avengers: Doomsday 17:45 · Nella gioia e nel dolore 18:00",
+  "sub": "La venere elettrica (la vénus électrique) 15:50 · Bentornati al sud 16:00, 17:40 · Salute! 16:00 · Avengers: Doomsday 17:45 · Nella gioia e nel dolore 18:00",
   "url": "https://www.kinemax.it/orari.php",
   "regular": true
  },
