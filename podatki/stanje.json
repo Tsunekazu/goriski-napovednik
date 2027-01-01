@@ -1,60 +1,66 @@
 {
  "kulturnidom-ng.si": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 0
  },
  "sng-ng.si": {
-  "ok": "2026-12-31T10:35+01:00",
-  "n": 19
+  "ok": "2027-01-01T10:55+01:00",
+  "n": 18
  },
  "mostovna.com": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 0
  },
  "zkdng.si": {
   "ok": "2026-12-31T10:35+01:00",
-  "n": 0
+  "n": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "failed": "2027-01-01T10:55+01:00"
  },
  "turizem-novagorica-vipavskadolina.si": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 3
  },
  "robin.si": {
   "ok": "2026-12-31T10:35+01:00",
-  "n": 0
+  "n": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "failed": "2027-01-01T10:55+01:00"
  },
  "kulturnidom.it": {
   "ok": "2026-12-29T10:44+01:00",
   "n": 6,
   "error": "HTTPError: HTTP Error 404: Not Found",
-  "failed": "2026-12-31T10:35+01:00"
+  "failed": "2027-01-01T10:55+01:00"
  },
  "centerbratuz.org": {
   "ok": "2026-12-31T10:35+01:00",
-  "n": 17
+  "n": 17,
+  "error": "0 dogodkov, prej jih je bilo več: morda se je stran spremenila",
+  "failed": "2027-01-01T10:55+01:00"
  },
  "kinemax.it": {
-  "ok": "2026-12-31T10:35+01:00",
-  "n": 6
+  "ok": "2027-01-01T10:55+01:00",
+  "n": 5
  },
  "teatroverdi.gorizia.it": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 11
  },
  "artistiassociatigorizia.it": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 15
  },
  "zskd.eu": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 0
  },
  "zskp.eu": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 0
  },
  "scopri.gorizia.it": {
-  "ok": "2026-12-31T10:35+01:00",
+  "ok": "2027-01-01T10:55+01:00",
   "n": 0
  },
  "glasbena-sola.si": {
@@ -197,10 +203,14 @@
  },
  "sigic.si": {
   "ok": "2026-12-31T10:35+01:00",
-  "n": 8
+  "n": 8,
+  "error": "0 dogodkov, prej jih je bilo več: morda se je stran spremenila",
+  "failed": "2027-01-01T10:55+01:00"
  },
  "centralala.si": {
   "ok": "2026-12-31T10:35+01:00",
-  "n": 0
+  "n": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "failed": "2027-01-01T10:55+01:00"
  }
 }
